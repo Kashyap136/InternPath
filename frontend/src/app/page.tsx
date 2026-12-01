@@ -22,6 +22,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { PublicHeader } from '@/components/public-header';
 import { PublicFooter } from '@/components/public-footer';
+import { ContactCards } from '@/components/contact-cards';
 import { BrandLoader } from '@/components/brand-loader';
 import { useSteadyLoading } from '@/lib/use-steady-loading';
 import {
@@ -790,7 +791,7 @@ export default function HomePage() {
                 <Link href="/policy" className="font-semibold text-primary-700 underline decoration-primary-200 underline-offset-4 hover:decoration-primary-600">
                   participation policy
                 </Link>
-                , or raise a concern in-app once signed in.
+                , <Link href="/contact" className="font-semibold text-primary-700 underline decoration-primary-200 underline-offset-4 hover:decoration-primary-600">contact us</Link>, or raise a concern in-app once signed in.
               </p>
             </div>
             <div className="space-y-3">
@@ -814,6 +815,27 @@ export default function HomePage() {
                 </details>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* =========================== Contact =========================== */}
+        <section className="py-16 sm:py-24" id="contact">
+          <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_1.5fr] lg:gap-16 lg:px-8">
+            <div>
+              <SectionHeading
+                eyebrow="Contact"
+                title="Talk to the team"
+                body="Questions, feedback or a partnership idea? Reach us directly."
+              />
+              <Link
+                href="/contact"
+                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary-700 underline decoration-primary-200 underline-offset-4 hover:decoration-primary-600"
+              >
+                All contact options
+                <ArrowRightIcon className="h-4 w-4" />
+              </Link>
+            </div>
+            <ContactCards />
           </div>
         </section>
 

@@ -18,6 +18,7 @@ const publicGroups: NavGroup[] = [
       { href: '/#how-it-works', label: 'How it works' },
       { href: '/#roles', label: 'Roles' },
       { href: '/about', label: 'About' },
+      { href: '/contact', label: 'Contact' },
     ],
   },
   {
@@ -66,6 +67,7 @@ export function PublicHeader() {
         { href: '/#roles', label: 'Roles' },
         { href: '/verify', label: 'Verify' },
         { href: '/about', label: 'About' },
+        { href: '/contact', label: 'Contact' },
       ];
 
   return (
