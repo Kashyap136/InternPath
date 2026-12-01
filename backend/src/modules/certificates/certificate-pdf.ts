@@ -93,7 +93,7 @@ export function renderCertificatePdf(data: CertificatePdfData): Promise<Buffer> 
       .text(data.recipientName, 0, y, { width: W, align: 'center' });
     y += 16;
     doc.moveTo(W / 2 - 180, y).lineTo(W / 2 + 180, y).lineWidth(1).strokeColor('#B9B1A8').stroke();
-    y += 18;
+    y += 20;
 
     // Body
     const programLine =
