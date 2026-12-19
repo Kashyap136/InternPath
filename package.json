@@ -8,6 +8,7 @@
     "frontend"
   ],
   "scripts": {
+    "test": "tsx --test backend/tests/*.test.ts",
     "dev": "npm run dev --workspace=@internpath/backend & npm run dev --workspace=@internpath/frontend",
     "dev:backend": "npm run dev --workspace=@internpath/backend",
     "dev:frontend": "npm run dev --workspace=@internpath/frontend",

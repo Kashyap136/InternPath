@@ -60,7 +60,7 @@ export const declineApplicationSchema = z.object({
 
 export const adminDecisionBodySchema = z.object({
   status: z.enum(['APPROVED', 'REJECTED']),
-  reason: z.string().min(1).max(500).optional(),
+  reason: z.string().trim().min(1).max(500).optional(),
 }).refine((data) => {
   if (data.status === 'REJECTED' && !data.reason) {
     return false;

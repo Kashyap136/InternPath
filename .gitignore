@@ -48,3 +48,4 @@ coverage/
 .netlify
 # Phase-0 remediation working artifacts (evidence + preservation snapshot; never commit)
 .audit-work/
+/submission-private/

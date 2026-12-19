@@ -208,6 +208,7 @@ npm run dev:frontend     # Web on http://localhost:3000
 | --- | --- |
 | `npm run dev:backend` / `dev:frontend` | Start the API or the web app in watch mode |
 | `npm run build` | Build the API and the web app |
+| `npm test` | Run application validation tests from the root after installation. No database or credentials required. |
 | `npm run typecheck` | Type-check both workspaces |
 | `npm run lint` | Lint both workspaces |
 | `npm run db:migrate:deploy` | Apply pending migrations |
